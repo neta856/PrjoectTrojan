@@ -1,0 +1,9 @@
+﻿<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="keylogger/keylogger.vcxproj" Id="fdb928fb-91b7-48d9-9cd7-63fcd367d699" />
+  <Project Path="netaservice/netaservice.csproj" />
+</Solution>
